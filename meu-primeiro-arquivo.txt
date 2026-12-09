@@ -1,0 +1,5 @@
+Meu primeiro arquivo no GitHub!
+
+Nome: Janaína
+Curso: Programação de Sistemas e Aplicações
+Data: 09/12/2026
