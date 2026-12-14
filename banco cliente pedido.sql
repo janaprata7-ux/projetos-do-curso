@@ -1,0 +1,18 @@
+CREATE TABLE IF NOT EXISTS `Cliente` (
+	`id` INTEGER UNSIGNED AUTO_INCREMENT,
+	`` VARCHAR(100),
+	`` ,
+	PRIMARY KEY(`id`)
+);
+
+
+CREATE TABLE IF NOT EXISTS `Pedido` (
+	`id` INTEGER UNSIGNED NOT NULL AUTO_INCREMENT,
+	`data_pedido` DATE,
+	`Id_Cliente` INTEGER,
+	`Valor_total` DECIMAL(10,2),
+	`status` VARCHAR(20),
+	PRIMARY KEY(`id`)
+);
+
+
